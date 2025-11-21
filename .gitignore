@@ -1,0 +1,12 @@
+# Dependencias (Muy pesado, nunca se sube)
+node_modules/
+
+# Variables de Entorno (Tus claves secretas, ¡NUNCA SUBIR!)
+.env
+
+# Archivos de sistema (Basura de Mac/Windows)
+.DS_Store
+Thumbs.db
+
+# Logs de errores
+npm-debug.log*
